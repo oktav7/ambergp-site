@@ -1,0 +1,9 @@
+# ambergp.com
+
+One page for Amber Growth Partners: the projects, how long Ed has been building software, and his bio. Plain HTML, nothing to build, no cookies, no trackers, nothing loaded from other servers.
+
+- `docs/` is what GitHub Pages serves. The page is `docs/index.html`; `docs/CNAME` holds the address.
+- `tools/images.js` draws the icons and the link preview: `~/.bun/bin/bun tools/images.js`.
+- Look at it: `cd docs && python3 -m http.server 8793 --bind 127.0.0.1`, then http://127.0.0.1:8793
+
+A push to `main` publishes, so every push needs Ed's go.

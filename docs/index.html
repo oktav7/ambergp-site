@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amber Growth Partners: apps by Ed Mitsura</title>
+  <meta name="description" content="Amber Growth Partners is where Ed Mitsura builds and runs his own apps: Linnea, a personal stylist for the clothes you own, and My Feed My Rules, a calmer YouTube.">
+  <link rel="icon" type="image/svg+xml" href="/img/icon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="/img/icon-48.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="canonical" href="https://ambergp.com/">
+  <meta property="og:title" content="Amber Growth Partners">
+  <meta property="og:description" content="Where Ed Mitsura builds and runs his own apps: Linnea and My Feed My Rules.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ambergp.com/">
+  <meta property="og:image" content="https://ambergp.com/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffbf00">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --amber: #ffbf00; --ink: #231a00;
+      --page: light-dark(#ffffff, #171510); --text: light-dark(#231f14, #f1ecdf); --quiet: light-dark(#645d4b, #b3aa95);
+      --line: light-dark(#e2ddd0, #3a3526);
+    }
+    * { box-sizing: border-box; min-width: 0; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--page); color: var(--text); font: 18px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+    .band { padding: clamp(52px, 7vw, 100px) max(5vw, 20px); }
+    .inner { max-width: 1120px; margin: 0 auto; }
+    h1, h2, h3 { line-height: 1.08; letter-spacing: -0.025em; text-wrap: balance; margin: 0; }
+    h1 { font-size: clamp(38px, 6.4vw, 78px); font-weight: 750; max-width: 14ch; }
+    h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 720; }
+    h3 { font-size: clamp(26px, 2.8vw, 34px); font-weight: 720; }
+    p { margin: 0; text-wrap: pretty; }
+    a { color: inherit; text-underline-offset: 4px; }
+    :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 4px; }
+
+    .top { background: var(--amber); color: var(--ink); padding-top: 24px; padding-bottom: clamp(150px, 19vw, 250px); }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: clamp(44px, 7vw, 92px); }
+    .brand { display: flex; align-items: center; gap: 11px; font-weight: 680; font-size: 19px; line-height: 1.2; text-decoration: none; }
+    .brand svg { width: 26px; height: 32px; flex: none; }
+    nav { display: flex; gap: 24px; font-size: 16px; }
+    nav a { text-decoration: none; padding: 10px 0; }
+    nav a:hover { text-decoration: underline; }
+    .lede { font-size: clamp(19px, 2vw, 23px); line-height: 1.45; max-width: 36em; margin-top: 26px; }
+
+    .projects { padding-top: 0; }
+    .pair { display: grid; grid-template-columns: 5fr 6fr; gap: 20px; margin-top: calc(-1 * clamp(98px, 12vw, 160px)); }
+    .project { display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; text-decoration: none; }
+    .project .words { padding: 34px 32px 30px; }
+    .project p { margin-top: 12px; font-size: 18px; }
+    .project .go { display: inline-block; margin-top: 18px; font-weight: 650; text-decoration: underline; text-decoration-thickness: 1.5px; }
+    .project:hover .go { text-decoration-thickness: 3px; }
+    .project .where { font-size: 16px; }
+    .linnea { background: #ececef; color: #1a1a1a; }
+    .linnea .shot { margin: auto auto 0; width: min(72%, 300px); height: 330px; overflow: hidden; border: 7px solid #1a1a1a; border-bottom: 0; border-radius: 40px 40px 0 0; background: #fff; }
+    .linnea .shot img { display: block; width: 100%; height: auto; }
+    .feed { background: #0e4a45; color: #fff; }
+    .feed .where { color: #cfe6e2; }
+    .feed .shot { margin: auto 0 0; padding: 0 32px 34px; }
+    .feed svg { display: block; width: 100%; height: auto; }
+
+    .time { border-top: 1px solid var(--line); }
+    .rows { margin-top: 40px; display: grid; gap: 26px; }
+    .row { display: grid; grid-template-columns: 300px 1fr; gap: 8px 32px; align-items: center; }
+    .row b { display: block; font-weight: 660; line-height: 1.3; }
+    .row span { color: var(--quiet); font-size: 16px; }
+    .track { display: grid; grid-template-columns: repeat(var(--n, 16), minmax(0, 1fr)); height: 26px; background: light-dark(#f4f1e8, #26221a); border-radius: 6px; overflow: hidden; }
+    .track i { background: var(--amber); border-radius: 6px; }
+    .axis { color: var(--quiet); font-size: 15px; }
+    .axis div { display: grid; grid-template-columns: repeat(var(--n, 16), minmax(0, 1fr)); }
+    .axis em { font-style: normal; white-space: nowrap; }
+    .axis em:last-child { grid-column: -2 / -1; justify-self: end; }
+
+    .about { border-top: 1px solid var(--line); }
+    .about .inner { display: grid; grid-template-columns: 300px minmax(0, 38em); gap: 24px 32px; }
+    .about .bio p + p { margin-top: 1.05em; }
+    .about .bio p:first-child { font-size: 22px; line-height: 1.45; }
+
+    footer { background: var(--ink); color: #efe6cc; font-size: 16px; }
+    footer .band { padding-block: 38px; }
+    footer .inner { display: grid; gap: 10px; }
+    footer p:last-child { color: #c3b791; font-size: 14.5px; max-width: 75ch; }
+
+    @media (max-width: 860px) {
+      .pair, .about .inner { grid-template-columns: minmax(0, 1fr); }
+      .row { grid-template-columns: minmax(0, 1fr); }
+      .row.axis > span { display: none; }
+    }
+    @media (max-width: 520px) { nav a:first-child { display: none; } .project .words { padding: 28px 24px 26px; } .feed .shot { padding: 0 24px 26px; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <div class="band top">
+    <div class="inner">
+      <header>
+        <a class="brand" href="/"><svg viewBox="0 0 26 32" aria-hidden="true"><path d="M13 0C13 0 26 12.6 26 20.2A13 11.8 0 0 1 0 20.2C0 12.6 13 0 13 0Z" fill="#231a00"/><circle cx="16.5" cy="20.5" r="3.2" fill="#ffbf00"/></svg>Amber Growth Partners</a>
+        <nav aria-label="Page"><a href="#projects">Projects</a><a href="#about">About Ed</a></nav>
+      </header>
+      <h1>Software that makes more of what you already have.</h1>
+      <p class="lede">Amber Growth Partners is where Ed Mitsura builds and runs his own apps. There are two so far: one for your wardrobe, one for YouTube.</p>
+    </div>
+  </div>
+
+  <main>
+    <div class="band projects" id="projects">
+      <div class="inner pair">
+        <a class="project linnea" href="https://linneastyle.com/">
+          <div class="words">
+            <h2 style="font-size:clamp(26px,2.8vw,34px)">Linnea</h2>
+            <p>A personal stylist for the clothes you already own. Photograph them once, and Linnea plans outfits and tells you why each one works.</p>
+            <p class="where">On the App Store, for iPhone.</p>
+            <span class="go">linneastyle.com</span>
+          </div>
+          <div class="shot"><img src="/img/linnea.jpg" width="660" height="1434" alt="Linnea's Stylist screen: a week of outfits made from the user's own clothes"></div>
+        </a>
+        <a class="project feed" href="https://myfeedmyrules.com/">
+          <div class="words">
+            <h2 style="font-size:clamp(26px,2.8vw,34px)">My Feed My Rules</h2>
+            <p>A Chrome extension that hides YouTube's home feed, Shorts, suggested videos and comments. Search and your own lists stay.</p>
+            <p class="where">Coming soon to the Chrome Web Store.</p>
+            <span class="go">myfeedmyrules.com</span>
+          </div>
+          <div class="shot">
+            <svg viewBox="0 0 520 250" role="img" aria-label="A drawn video page before and after: the suggested videos and comments are gone, the video stays">
+              <g>
+                <rect width="250" height="212" rx="10" fill="#fff"/>
+                <rect x="60" y="11" width="130" height="13" rx="6.5" fill="#dbe7e5"/>
+                <rect x="12" y="36" width="148" height="84" rx="6" fill="#ffd890"/><path d="M12 98Q50 82 88 94T160 88V114a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6Z" fill="#1b7068"/>
+                <rect x="12" y="129" width="112" height="8" rx="4" fill="#10302d"/>
+                <g fill="#c4d3d0"><rect x="12" y="150" width="148" height="6" rx="3"/><rect x="12" y="164" width="120" height="6" rx="3"/><rect x="12" y="178" width="136" height="6" rx="3"/><rect x="12" y="192" width="96" height="6" rx="3"/></g>
+                <g><rect x="172" y="36" width="66" height="37" rx="5" fill="#e4572e"/><rect x="172" y="79" width="66" height="37" rx="5" fill="#7b4bd1"/><rect x="172" y="122" width="66" height="37" rx="5" fill="#2f7de1"/><rect x="172" y="165" width="66" height="37" rx="5" fill="#c2387b"/></g>
+              </g>
+              <g transform="translate(270 0)">
+                <rect width="250" height="212" rx="10" fill="#fff"/>
+                <rect x="60" y="11" width="130" height="13" rx="6.5" fill="#dbe7e5"/>
+                <rect x="12" y="36" width="148" height="84" rx="6" fill="#ffd890"/><path d="M12 98Q50 82 88 94T160 88V114a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6Z" fill="#1b7068"/>
+                <rect x="12" y="129" width="112" height="8" rx="4" fill="#10302d"/>
+              </g>
+              <g fill="#cfe6e2" font-family="system-ui, -apple-system, sans-serif" font-size="16"><text x="0" y="240">Before</text><text x="270" y="240">After</text></g>
+            </svg>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="band time" id="time">
+      <div class="inner">
+        <h2>Building software since September 2025</h2>
+        <div class="rows">
+          <div class="row"><div><b>Investment software and consulting</b><span>September 2025 to July 2026</span></div><div class="track" aria-hidden="true"><i style="grid-column:1 / span 11"></i></div></div>
+          <div class="row"><div><b>Linnea</b><span>Since July 2026</span></div><div class="track" aria-hidden="true"><i style="grid-column:11 / -1"></i></div></div>
+          <div class="row"><div><b>My Feed My Rules</b><span>Since December 2026</span></div><div class="track" aria-hidden="true"><i style="grid-column:16 / -1"></i></div></div>
+          <div class="row axis" aria-hidden="true"><span></span><div><em style="grid-column:1">Sep 2025</em><em>Now</em></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="band about" id="about">
+      <div class="inner">
+        <h2>About Ed</h2>
+        <div class="bio">
+          <p>I'm Ed Mitsura. I've spent 19 years in real estate investing, in private equity and private debt: underwriting deals, buying assets and managing portfolios. I have an MBA from the University of Toronto.</p>
+          <p>In September 2025 I started building software for the work I know best: investing. I consulted alongside it until July 2026.</p>
+          <p>In July 2026 I started Linnea and took it from an idea to the App Store. In December 2026 I started My Feed My Rules. I decide what gets built and how it should feel, and I build it with AI agents, from the first sketch to the payments.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="band"><div class="inner">
+      <p><a href="https://linneastyle.com/">Linnea</a> &nbsp; <a href="https://myfeedmyrules.com/">My Feed My Rules</a></p>
+      <p>© 2026 Ed Mitsura. This site has no cookies and no trackers.</p>
+      <p>YouTube is a trademark of Google LLC. My Feed My Rules is an independent product, not made or endorsed by Google.</p>
+    </div></div>
+  </footer>
+  <script>
+    // Months from September 2025 to today, so the bars keep growing without an edit.
+    const now = new Date();
+    document.documentElement.style.setProperty('--n', Math.max(16, (now.getFullYear() - 2025) * 12 + now.getMonth() - 7));
+  </script>
+</body>
+</html>
