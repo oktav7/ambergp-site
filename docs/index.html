@@ -51,6 +51,8 @@
     .pair { display: grid; grid-template-columns: 5fr 6fr; gap: 20px; margin-top: calc(-1 * clamp(98px, 12vw, 160px)); }
     .project { display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; text-decoration: none; }
     .project .words { padding: 34px 32px 30px; }
+    .project .logo { display: block; width: 56px; height: 56px; border-radius: 25%; margin-bottom: 18px; }
+    .project h2 { font-size: clamp(23px, 2.7vw, 34px); }
     .project p { margin-top: 12px; font-size: 18px; }
     .project .go { display: inline-block; margin-top: 18px; font-weight: 650; text-decoration: underline; text-decoration-thickness: 1.5px; }
     .project:hover .go { text-decoration-thickness: 3px; }
@@ -85,10 +87,12 @@
     footer { background: var(--ink); color: #efe6cc; font-size: 16px; }
     footer .band { padding-block: 38px; }
     footer .inner { display: grid; gap: 10px; }
+    footer a { white-space: nowrap; }
     footer p:last-child { color: #c3b791; font-size: 14.5px; max-width: 75ch; }
 
     @media (max-width: 860px) {
       .pair, .about .inner { grid-template-columns: minmax(0, 1fr); }
+      .project h2 { font-size: min(26px, 6.3vw); }
       .row { grid-template-columns: minmax(0, 1fr); }
       .row.axis > span { display: none; }
     }
@@ -113,7 +117,8 @@
       <div class="inner pair">
         <a class="project linnea" href="https://linneastyle.com/">
           <div class="words">
-            <h2 style="font-size:clamp(26px,2.8vw,34px)">Linnea</h2>
+            <img class="logo" src="/img/linnea-logo.png" width="56" height="56" alt="Linnea logo">
+            <h2>Linnea: Capsule Wardrobe</h2>
             <p>A personal stylist for the clothes you already own. Photograph them once, and Linnea plans outfits and tells you why each one works.</p>
             <p class="where">On the App Store, for iPhone.</p>
             <span class="go">linneastyle.com</span>
@@ -122,7 +127,8 @@
         </a>
         <a class="project feed" href="https://myfeedmyrules.com/">
           <div class="words">
-            <h2 style="font-size:clamp(26px,2.8vw,34px)">My Feed My Rules</h2>
+            <img class="logo" src="/img/myfeedmyrules-logo.svg" width="56" height="56" alt="My Feed My Rules logo">
+            <h2>My Feed My Rules</h2>
             <p>A Chrome extension that hides YouTube's home feed, Shorts, suggested videos and comments. Search and your own lists stay.</p>
             <p class="where">Coming soon to the Chrome Web Store.</p>
             <span class="go">myfeedmyrules.com</span>
@@ -155,7 +161,7 @@
         <h2>Building software since September 2025</h2>
         <div class="rows">
           <div class="row"><div><b>Investment software and consulting</b><span>September 2025 to July 2026</span></div><div class="track" aria-hidden="true"><i style="grid-column:1 / span 11"></i></div></div>
-          <div class="row"><div><b>Linnea</b><span>Since July 2026</span></div><div class="track" aria-hidden="true"><i style="grid-column:11 / -1"></i></div></div>
+          <div class="row"><div><b>Linnea: Capsule Wardrobe</b><span>Since July 2026</span></div><div class="track" aria-hidden="true"><i style="grid-column:11 / -1"></i></div></div>
           <div class="row"><div><b>My Feed My Rules</b><span>Since December 2026</span></div><div class="track" aria-hidden="true"><i style="grid-column:16 / -1"></i></div></div>
           <div class="row axis" aria-hidden="true"><span></span><div><em style="grid-column:1">Sep 2025</em><em>Now</em></div></div>
         </div>
@@ -177,7 +183,7 @@
 
   <footer>
     <div class="band"><div class="inner">
-      <p><a href="https://linneastyle.com/">Linnea</a> &nbsp; <a href="https://myfeedmyrules.com/">My Feed My Rules</a> &nbsp; <a href="mailto:hello@ambergp.com">hello@ambergp.com</a> &nbsp; <a href="https://x.com/edmitsura" rel="me">Ed on X</a></p>
+      <p><a href="https://linneastyle.com/">Linnea: Capsule Wardrobe</a> &nbsp; <a href="https://myfeedmyrules.com/">My Feed My Rules</a> &nbsp; <a href="mailto:hello@ambergp.com">hello@ambergp.com</a> &nbsp; <a href="https://x.com/edmitsura" rel="me">Ed on X</a></p>
       <p>© 2026 Ed Mitsura. This site has no cookies and no trackers.</p>
       <p>YouTube is a trademark of Google LLC. My Feed My Rules is an independent product, not made or endorsed by Google.</p>
     </div></div>
